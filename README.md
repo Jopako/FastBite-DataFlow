@@ -32,6 +32,7 @@ docker-compose up -d
 Acesse no navegador:
 http://localhost
 ```
+---
 
 # DataFlow
 Este projeto faz parte de um desafio técnico para implementar alta disponibilidade na infraestrutura da fintech DataFlow. O objetivo principal é garantir que a API de pagamentos suporte múltiplas requisições simultâneas, utilizando Docker para orquestração e Nginx como Load Balancer (Round-Robin).
