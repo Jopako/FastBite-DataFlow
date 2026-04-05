@@ -1,0 +1,6 @@
+# FastBite — A startup que cresceu rápido demais
+
+## A FastBite é uma startup de delivery de comida saudável fundada por dois amigos em Florianópolis. Nos primeiros meses, eles serviam o site diretamente de um servidor Node.js na porta 3000. Com o crescimento, o CTO percebeu que era insustentável: qualquer deploy derrubava o site, não havia separação de ambientes e o servidor ficava exposto diretamente na internet.
+
+## A primeira missão: containerizar a aplicação com Docker e colocar o Nginx como reverse proxy na frente, garantindo que o site responda na porta 80 sem expor o Node.js diretamente.
+ 
